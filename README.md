@@ -1,17 +1,17 @@
-# 📊 Employees Analytics Dashboard
+# Employees Analytics Dashboard
 
 
 Projeto focado exclusivamente no uso do Power Bi para a criação de um dashboard, utilizando o banco de dados de uma empresa que registra o engajamento e satisfação de seus funcionários, entre outros fatores.
 
 ---
 
-# 📌 Sobre o Projeto
+# Sobre o Projeto
 
 O projeto consiste em analisar os dados de uma empresa utilizando o Power BI como principal ferramenta de análise e visualização. As conclusões foram obtidas por meio dos gráficos gerados, respondendo às perguntas definidas inicialmente e, posteriormente, reunidas em um dashboard que sintetiza os aspectos mais relevantes da análise.
 
 ---
 
-# 🎯 Objetivos
+# Objetivos
 
 Responder às seguintes perguntas:
 
@@ -27,7 +27,7 @@ Responder às seguintes perguntas:
 
 ---
 
-# 📂 Base de Dados
+# Base de Dados
 
 **Fonte:**
 
@@ -39,14 +39,14 @@ A base de dados é composta por duas tabelas: employee_data e employee_engagemen
 
 ---
 
-# 🛠 Ferramentas Utilizadas
+# Ferramentas Utilizadas
 
 - Power BI
 - Git
 - GitHub
   
 ---
-# 📊 Dashboard
+# Dashboard
 
 ## 01_Engagement
 
@@ -108,7 +108,7 @@ Análise do número de rescisões por mês.
 
 O dashboard geral reunindo os gráficos apresentados ao longo da análise.
 
-# 💡 Principais Insights
+# Principais Insights
 
 - Qual é o nível geral de engajamento e satisfação dos funcionários?
 
@@ -131,7 +131,7 @@ O dashboard geral reunindo os gráficos apresentados ao longo da análise.
 
 ---
 
-# 📁 Estrutura do Repositório
+# Estrutura do Repositório
 
 ```text
 Employees-Analytics-Dashboard
@@ -149,7 +149,7 @@ Employees-Analytics-Dashboard
 
 ---
 
-# 🚀 Habilidades Demonstradas
+# Habilidades Demonstradas
 
 - Power BI
 - Data Visualization
@@ -161,7 +161,7 @@ Employees-Analytics-Dashboard
 
 ---
 
-# 👨‍💻 Autor
+# Autor
 
 Lailson de Menezes
 
