@@ -134,13 +134,24 @@ O dashboard geral reunindo os gráficos apresentados ao longo da análise.
 # Estrutura do Repositório
 
 ```text
-Employees-Analytics-Dashboard
+employees_analytics_dashboard
 │
 ├── data
+│   ├── employee_data.csv
+│   └── employee_engagement_survey_data.csv
 │
 ├── images
+│   ├── 01_Engagement.jpg
+│   ├── 02_Satisfaction.jpg
+│   ├── 03_Work_Life_Balance.jpg
+│   ├── 04_Engagement_%.jpg
+│   ├── 05_Satisfaction_%.jpg
+│   ├── 06_Average_WL_Balance.jpg
+│   ├── 07_Termination_by_Month.jpg
+│   └── 08_dashboard.jpg
 │
 ├── powerbi
+│   └── RH - Analyses.pbix
 │
 ├── LICENSE
 │
